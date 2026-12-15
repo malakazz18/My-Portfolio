@@ -936,6 +936,8 @@ const skills=[
 ];
 const journey=[
  ['About me','How I learn','Tunisia','I pick up new tools quickly by trying them on a real problem. I start small, test what works and adapt as I go.','I speak Arabic (native), French (fluent) and English (C1).'],
+ ['Award','2nd place · IEEE WIE Affinity Group Ideathon','IEEE WIE Affinity Group ESPRIT Student Branch · August 2026','My teammate and I developed the concept for <strong>Wave</strong>, a fleet and battery management solution for electric scooters.','I designed the mobile dashboard for fleet owners. It brings together RFID, GPS, BLE, and battery management system (BMS) data so owners can identify individual batteries, locate scooters, and monitor battery health.'],
+ ['Volunteering','SOS Children’s Villages','Student ambassador','',''],
  ['Internship','Telecom internship','Upcoming · January 2027 · 4–6 months','A teammate and I will build an AI assistant to monitor network performance. We’ll prepare the data, calculate key performance indicators and flag anomalies and trends.','The plan is to bring those findings into a dashboard and generate reports for the network team.'],
  ['Certificates','Certifications','Completed','<strong>Orange Digital Center</strong><br>Power BI<br>AI and n8n','<strong>365 Data Science</strong><br>Introduction to Natural Language Processing<br>GitHub'],
  ['Research','PhysioNet · PTB-XL','Planned independent project','How much information does a model lose when it has fewer ECG leads to work with?','I plan to compare 12, 6, 3 and 1 lead on the PTB-XL dataset and study how well models identify anterior and inferior myocardial infarction patterns.']
@@ -974,7 +976,7 @@ function project(i){
  let [,name,slug,stack,challenge,result]=projects[i];
  return '<h3>'+name+'</h3><p class="meta">'+stack+'</p><p>'+challenge+'</p><p>'+result+'</p>'+anchor(github+'/'+slug,'View on GitHub')
 }
-function entry(i){let [,name,time,a,b]=journey[i];return '<h3>'+name+'</h3><p class="meta">'+time+'</p><p>'+a+'</p><p>'+b+'</p>'}
+function entry(i){let [,name,time,...paragraphs]=journey[i];return '<h3>'+name+'</h3>'+(time?'<p class="meta">'+time+'</p>':'')+paragraphs.filter(Boolean).map(text=>'<p>'+text+'</p>').join('')}
 function skill(i){
  let [name,level,desc,j]=skills[i];return '<h3>'+name+'</h3><p class="meta">'+level+'</p><p>'+desc+'</p>'+(j<3?'<button class="link" data-go="2" data-item="'+j+'">'+icon('flag')+projects[j][1]+'</button>':anchor(github+'/'+(j===3?'school-microservice':'congenital-heart-disease-rag'),'View on GitHub'))
 }
