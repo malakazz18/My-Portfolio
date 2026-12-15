@@ -935,7 +935,7 @@ const skills=[
  ['n8n','Project experience','I built a workflow to index documents in Qdrant and retrieve relevant passages for a congenital heart disease assistant.',4]
 ];
 const journey=[
- ['About me','How I learn','Tunisia','I pick up new tools quickly by trying them on a real problem. I start small, test what works and adapt as I go.','I speak Arabic (native), French (fluent) and English (C1).'],
+ ['About me','About me','','I study Business Computing, with a focus on databases, data analysis, and machine learning.','I’m interested in using AI to make a meaningful impact in areas like healthcare and environmental protection.'],
  ['Award','2nd place · IEEE WIE Affinity Group Ideathon','IEEE WIE Affinity Group ESPRIT Student Branch · August 2026','My teammate and I developed the concept for <strong>Wave</strong>, a fleet and battery management solution for electric scooters.','I designed the mobile dashboard for fleet owners. It brings together RFID, GPS, BLE, and battery management system (BMS) data so owners can identify individual batteries, locate scooters, and monitor battery health.'],
  ['Volunteering','SOS Children’s Villages','Student ambassador','',''],
  ['Internship','Telecom internship','Upcoming · January 2027 · 4–6 months','A teammate and I will build an AI assistant to monitor network performance. We’ll prepare the data, calculate key performance indicators and flag anomalies and trends.','The plan is to bring those findings into a dashboard and generate reports for the network team.'],
@@ -980,7 +980,7 @@ function entry(i){let [,name,time,...paragraphs]=journey[i];return '<h3>'+name+'
 function skill(i){
  let [name,level,desc,j]=skills[i];return '<h3>'+name+'</h3><p class="meta">'+level+'</p><p>'+desc+'</p>'+(j<3?'<button class="link" data-go="2" data-item="'+j+'">'+icon('flag')+projects[j][1]+'</button>':anchor(github+'/'+(j===3?'school-microservice':'congenital-heart-disease-rag'),'View on GitHub'))
 }
-$('resume').innerHTML='<h1>Malak Azzouz</h1><p>'+$('role').textContent+' · Tunisia</p>'+contact()+'<h2>Profile</h2><p>'+$('intro').textContent+'</p><h2>Selected projects</h2>'+projects.map((_,i)=>'<article>'+project(i)+'</article>').join('')+'<h2>Skills</h2><ul>'+skills.map(([name,level,desc])=>'<li><strong>'+name+'</strong> · '+level+'<br>'+desc+'</li>').join('')+'</ul><h2>Experience, certifications and research</h2>'+journey.map((_,i)=>'<article>'+entry(i)+'</article>').join('')
+$('resume').innerHTML='<h1>Malak Azzouz</h1><p>'+$('role').textContent+'</p>'+contact()+'<h2>About me</h2><article>'+journey[0].slice(3).map(p=>'<p>'+p+'</p>').join('')+'</article><h2>Selected projects</h2>'+projects.map((_,i)=>'<article>'+project(i)+'</article>').join('')+'<h2>Skills</h2><ul>'+skills.map(([name,level,desc])=>'<li><strong>'+name+'</strong> · '+level+'<br>'+desc+'</li>').join('')+'</ul><h2>Languages</h2><p>Arabic (native), French (fluent) and English (C1).</p><h2>Experience, certifications and research</h2>'+journey.slice(1).map((_,i)=>'<article>'+entry(i+1)+'</article>').join('')
 chapters.forEach(([label,place,key],i)=>{
  let b='<button data-go="'+i+'"';
  document.querySelector('nav').innerHTML+=b+'>'+label+'</button>';
