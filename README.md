@@ -6,7 +6,8 @@ I'm particularly interested in using AI to make a positive impact in areas such 
 
 This portfolio brings together my technical projects, experiences, and interests through an interactive 3D world inspired by the beauty and storytelling of Toussaint from *The Witcher 3: Blood and Wine*.
 
-![Portfolio Preview](preview.jpg)
+<img width="1836" height="881" alt="Capture d&#39;écran 2026-12-16 125237" src="https://github.com/user-attachments/assets/5e1f8b28-354a-4f21-8b46-f27d6afa081f" />
+
 
 ## About Me
 
