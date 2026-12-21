@@ -162,7 +162,7 @@ Each location represents a different part of my professional journey.
 - Optional ambient audio.
 - Responsive desktop and mobile layouts.
 - Keyboard navigation.
-- Reduced-motion support.
+- The garden starts moving automatically. You can pause it at any time. Reduced-motion settings disable camera flights, parallax and decorative transitions.
 - Plain résumé view for recruiters.
 
 ### Built With

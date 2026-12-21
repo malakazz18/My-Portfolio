@@ -1660,15 +1660,14 @@ async function sound(on){
 }
 $('sound').onclick=()=>sound($('sound').getAttribute('aria-pressed')!=='true');sound(false)
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&audio)audio.suspend();else if(audio&&$('sound').getAttribute('aria-pressed')==='true')audio.resume()})
-const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 function setPaused(frozen){
  body.classList.toggle('paused',frozen);
  const b=$('pause');
  b.title=frozen?'Play animation':'Pause animation';
  b.setAttribute('aria-label',b.title);b.innerHTML=icon(frozen?'play':'pause');
 }
-setPaused(reduced.matches);
-reduced.addEventListener('change',e=>setPaused(e.matches));
+// Start the garden on load. Reduced motion still skips camera flights and parallax.
+setPaused(false);
 $('pause').onclick=()=>setPaused(!body.classList.contains('paused'));
 addEventListener('hashchange',()=>{if(tour&&!tour.still&&location.hash==='#research'){if(plain)togglePlain(false);navigate(2,projects.indexOf(ecg))}});
 navigate(0,0,false);togglePlain(false)
