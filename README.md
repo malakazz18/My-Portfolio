@@ -6,7 +6,7 @@ I'm particularly interested in using AI to make a positive impact in areas such 
 
 This portfolio brings together my technical projects, experiences, and interests through an interactive 3D world inspired by the beauty and storytelling of Toussaint from *The Witcher 3: Blood and Wine*.
 
-<img width="1836" height="881" alt="Capture d&#39;écran 2026-12-16 125237" src="https://github.com/user-attachments/assets/5e1f8b28-354a-4f21-8b46-f27d6afa081f" />
+[![Sunlit palace, alpine peaks and flower gardens in my interactive portfolio](preview.jpg)](https://malakazz18.github.io/My-Portfolio/)
 
 
 ## About Me
@@ -123,13 +123,11 @@ Community engagement is an important part of my journey and reflects my belief i
 - Introduction to Natural Language Processing
 - GitHub
 
-## Upcoming Projects
+## Research in progress
 
-### ECG Classification — PhysioNet PTB-XL
+### [ECG analysis with fewer leads · PhysioNet PTB-XL](https://github.com/malakazz18/ptb-xl-reduced-lead-mi-detection)
 
-A planned independent research project exploring deep learning applications in healthcare.
-
-The objective is to investigate how reducing the number of ECG leads affects the ability of machine learning models to identify myocardial infarction patterns.
+My research asks how well a model can detect signs of a heart attack when it has fewer ECG leads. I’m comparing 12, 6, 3 and 1 lead using the PTB-XL dataset.
 
 **Areas of interest:**
 
